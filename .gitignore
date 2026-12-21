@@ -1,0 +1,18 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local preview / tooling leftovers
+node_modules/
+__pycache__/
+*.log
+
+# Never commit credentials, environment files or deploy tokens
+.env
+.env.*
+*.pem
+*.key
+.wrangler/

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /setup/
+Disallow: /track/
+
+Sitemap: https://sallati.pages.dev/sitemap.xml
